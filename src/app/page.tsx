@@ -1,12 +1,9 @@
+// added by AO
 import { getUser } from "@/actions";
 import { getProjects } from "@/actions/get-projects";
 import { createProject } from "@/actions/create-project";
 import { MainContent } from "./main-content";
 import { redirect } from "next/navigation";
-
-function helloWorld() {
-  return "Hello, World!";
-}
 
 export default async function Home() {
   const user = await getUser();
